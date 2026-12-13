@@ -1,0 +1,163 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #080e18;
+  color: #e8f4ff;
+  font-family: Inter, Arial, sans-serif;
+  min-height: 100vh;
+}
+
+header {
+  height: 68px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 28px;
+  background: #0c1725;
+  border-bottom: 1px solid #1b3449;
+}
+
+.logo {
+  font-size: 19px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  color: #22d3ee;
+}
+
+.status {
+  color: #4ade80;
+  font-size: 12px;
+}
+
+main {
+  max-width: 1450px;
+  margin: auto;
+  padding: 28px;
+}
+
+.heading {
+  margin-bottom: 22px;
+}
+
+.heading h1 {
+  font-size: 27px;
+  margin-bottom: 8px;
+}
+
+.heading p {
+  color: #8197aa;
+  font-size: 13px;
+}
+
+.workspace {
+  display: grid;
+  grid-template-columns: 1fr 260px;
+  gap: 18px;
+}
+
+.viewport {
+  position: relative;
+  height: min(68vh, 680px);
+  min-height: 400px;
+  overflow: hidden;
+  border: 1px solid #24445c;
+  border-radius: 12px;
+  background: #07111e;
+}
+
+#renderCanvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+}
+
+.viewport-label {
+  position: absolute;
+  top: 18px;
+  left: 18px;
+  color: #9fb6c9;
+  font-size: 11px;
+  pointer-events: none;
+  letter-spacing: 1px;
+}
+
+.hint {
+  position: absolute;
+  bottom: 16px;
+  left: 18px;
+  color: #a4bacb;
+  font-size: 11px;
+  pointer-events: none;
+}
+
+.sidebar {
+  background: #0c1725;
+  border: 1px solid #1b3449;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.sidebar h3 {
+  font-size: 14px;
+  margin-bottom: 18px;
+}
+
+.control {
+  padding: 13px 0;
+  border-bottom: 1px solid #203247;
+}
+
+.control label {
+  display: block;
+  color: #9bb0c2;
+  font-size: 12px;
+  margin-bottom: 8px;
+}
+
+.control span {
+  color: #22d3ee;
+  font-size: 12px;
+}
+
+.info {
+  margin-top: 22px;
+  color: #8299ac;
+  font-size: 11px;
+  line-height: 2;
+}
+
+.info strong {
+  color: #d3e5f2;
+}
+
+footer {
+  padding: 22px 28px;
+  color: #62788c;
+  font-size: 11px;
+  text-align: center;
+}
+
+@media (max-width: 850px) {
+  .workspace {
+    grid-template-columns: 1fr;
+  }
+
+  .viewport {
+    height: 55vh;
+  }
+
+  main {
+    padding: 16px;
+  }
+
+  header {
+    padding: 0 16px;
+  }
+}
+

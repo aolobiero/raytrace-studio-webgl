@@ -1,0 +1,75 @@
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#080e18" />
+    <meta name="description" content="RayTrace Studio - Interactive WebGL 2 graphics and ray tracing." />
+    <title>RayTrace Studio | WebGL Renderer</title>
+  </head>
+
+  <body>
+    <header>
+      <div class="logo">RAYTRACE STUDIO</div>
+      <div class="status">● WEBGL 2 ENGINE</div>
+    </header>
+
+    <main>
+      <section class="heading">
+        <h1>Real-Time Rendering Lab</h1>
+        <p>Exploring 3D graphics, ray intersections and GPU rendering.</p>
+      </section>
+
+      <section class="workspace">
+        <div class="viewport">
+          <canvas id="renderCanvas"></canvas>
+          <div class="viewport-label">SCENE VIEWPORT / PERSPECTIVE</div>
+          <div class="hint">Drag to orbit · Scroll to zoom</div>
+        </div>
+
+        <aside class="sidebar">
+          <h3>Scene Properties</h3>
+
+          <div class="control">
+            <label>Renderer</label>
+            <span>WebGL 2 / GLSL ES 3.00</span>
+          </div>
+
+          <div class="control">
+            <label>Objects</label>
+            <span>3 Spheres + Ground Plane</span>
+          </div>
+
+          <div class="control">
+            <label>Lighting</label>
+            <span>Phong + Reflections + Snell Refraction & Dispersion</span>
+          </div>
+
+          <div class="control">
+            <label>Shadows</label>
+            <span>Soft Penumbra Shadows + Optical Caustics</span>
+          </div>
+
+          <div class="info">
+            <strong>Interaction</strong><br />
+            Left mouse: Orbit camera<br />
+            Mouse wheel: Zoom<br />
+            <br />
+            <strong>Engine</strong><br />
+            JavaScript<br />
+            WebGL 2<br />
+            GLSL
+          </div>
+        </aside>
+      </section>
+    </main>
+
+    <footer>
+      RAYTRACE STUDIO · GROUP 14 GRAPHICS PROGRAMMING PROJECT
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
+
